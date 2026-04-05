@@ -174,3 +174,4 @@ cython_debug/
 .pypirc
 
 *.pkl
+"src/cosine_sim.pkl" 
